@@ -1,0 +1,3 @@
+ch=input("enter a character")
+ASCII_value=ord(ch)
+print("ASCII value",ASCII_value)

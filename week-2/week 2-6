@@ -1,0 +1,4 @@
+name1=input("enter first string")
+name2=input("enter second string")
+result=name1+" "+name2
+print("concatenated name",result)
