@@ -1,0 +1,4 @@
+n=int(input("enter the number" ))
+p=int(input("enter the power"))
+result=n**p
+print("power=",result)
